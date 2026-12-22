@@ -1,0 +1,287 @@
+{
+  "runId": "MOCK-RUN-ONLY",
+  "runStatus": "completed",
+  "startedAt": "2026-12-22T00:00:00.000Z",
+  "completedAt": "2026-12-22T00:12:00.000Z",
+  "generatedAt": "2026-12-22T00:13:00.000Z",
+  "mock": true,
+  "notice": "MOCK ONLY. All records, repository details, timestamps, test results, hashes, gate statuses and PR details below are synthetic and do not describe real activity.",
+  "cards": [
+    {
+      "id": "MOCK ONLY - ISSUE-001",
+      "title": "MOCK ONLY - Synthetic proven issue (crash report)",
+      "repositoryName": "MOCK ONLY - synthetic-library",
+      "repositoryUrl": null,
+      "issueNumber": null,
+      "issueReference": "MOCK ONLY - synthetic issue reference",
+      "issueUrl": null,
+      "verdict": "PROVEN",
+      "summary": "MOCK ONLY - Illustrates a hypothetical crash report meeting the expected proof fields; no repository or test was actually checked.",
+      "createdAt": "2026-12-22T00:01:00.000Z",
+      "updatedAt": "2026-12-22T00:05:00.000Z",
+      "runs": [
+        {
+          "status": "fail",
+          "exitCode": 1,
+          "output": "MOCK ONLY - Synthetic TypeError: cannot read property",
+          "startedAt": "2026-12-22T00:02:00.000Z",
+          "completedAt": "2026-12-22T00:02:10.000Z",
+          "errorType": "MOCK ONLY - TypeError",
+          "errorMessage": "MOCK ONLY - synthetic error signature"
+        },
+        {
+          "status": "fail",
+          "exitCode": 1,
+          "output": "MOCK ONLY - Synthetic TypeError: cannot read property",
+          "startedAt": "2026-12-22T00:02:20.000Z",
+          "completedAt": "2026-12-22T00:02:30.000Z",
+          "errorType": "MOCK ONLY - TypeError",
+          "errorMessage": "MOCK ONLY - synthetic error signature"
+        },
+        {
+          "status": "fail",
+          "exitCode": 1,
+          "output": "MOCK ONLY - Synthetic TypeError: cannot read property",
+          "startedAt": "2026-12-22T00:02:40.000Z",
+          "completedAt": "2026-12-22T00:02:50.000Z",
+          "errorType": "MOCK ONLY - TypeError",
+          "errorMessage": "MOCK ONLY - synthetic error signature"
+        }
+      ],
+      "errorType": "MOCK ONLY - TypeError",
+      "errorMessage": "MOCK ONLY - synthetic error signature",
+      "stackInsideProjectCode": true,
+      "testPath": "MOCK ONLY - test/synthetic-repro.test.ts",
+      "testHash": "MOCK ONLY - NOT A REAL HASH",
+      "testHashVerified": true,
+      "breakingCommit": "MOCK ONLY - NOT A REAL COMMIT",
+      "suspectLocation": "MOCK ONLY - src/synthetic.ts:12",
+      "sonarGate": "PASSED",
+      "sonarLink": null,
+      "pullRequestUrl": null,
+      "pullRequestState": "NOT_CREATED",
+      "duplicateOf": null,
+      "blockedReason": null,
+      "workerSteps": [
+        { "stage": "MOCK ONLY - intake", "completedAt": "2026-12-22T00:01:30.000Z" },
+        { "stage": "MOCK ONLY - reproduce", "completedAt": "2026-12-22T00:03:00.000Z" },
+        { "stage": "MOCK ONLY - verify", "completedAt": "2026-12-22T00:04:00.000Z" }
+      ],
+      "checkpointStatus": "completed",
+      "mock": true
+    },
+    {
+      "id": "MOCK ONLY - ISSUE-002",
+      "title": "MOCK ONLY - Synthetic unexpected output report",
+      "repositoryName": "MOCK ONLY - synthetic-library",
+      "repositoryUrl": null,
+      "issueNumber": null,
+      "issueReference": "MOCK ONLY - synthetic issue reference",
+      "issueUrl": null,
+      "verdict": "NEEDS_CONFIRMATION",
+      "summary": "MOCK ONLY - A hypothetical test fails consistently, but the expected output requires maintainer judgement.",
+      "createdAt": "2026-12-22T00:05:00.000Z",
+      "updatedAt": "2026-12-22T00:07:00.000Z",
+      "runs": [
+        {
+          "status": "fail",
+          "exitCode": 1,
+          "output": "MOCK ONLY - Synthetic assertion mismatch",
+          "startedAt": "2026-12-22T00:05:10.000Z",
+          "completedAt": "2026-12-22T00:05:20.000Z"
+        },
+        {
+          "status": "fail",
+          "exitCode": 1,
+          "output": "MOCK ONLY - Synthetic assertion mismatch",
+          "startedAt": "2026-12-22T00:05:30.000Z",
+          "completedAt": "2026-12-22T00:05:40.000Z"
+        },
+        {
+          "status": "fail",
+          "exitCode": 1,
+          "output": "MOCK ONLY - Synthetic assertion mismatch",
+          "startedAt": "2026-12-22T00:05:50.000Z",
+          "completedAt": "2026-12-22T00:06:00.000Z"
+        }
+      ],
+      "errorType": null,
+      "errorMessage": null,
+      "stackInsideProjectCode": null,
+      "testPath": "MOCK ONLY - test/synthetic-output.test.ts",
+      "testHash": "MOCK ONLY - NOT A REAL HASH",
+      "testHashVerified": null,
+      "breakingCommit": null,
+      "suspectLocation": null,
+      "sonarGate": "PENDING",
+      "sonarLink": null,
+      "pullRequestUrl": null,
+      "pullRequestState": "NOT_CREATED",
+      "duplicateOf": null,
+      "blockedReason": null,
+      "workerSteps": [
+        { "stage": "MOCK ONLY - intake", "completedAt": "2026-12-22T00:05:05.000Z" },
+        { "stage": "MOCK ONLY - reproduce", "completedAt": "2026-12-22T00:06:05.000Z" }
+      ],
+      "checkpointStatus": "completed",
+      "mock": true
+    },
+    {
+      "id": "MOCK ONLY - ISSUE-003",
+      "title": "MOCK ONLY - Synthetic intermittent report",
+      "repositoryName": "MOCK ONLY - synthetic-library",
+      "repositoryUrl": null,
+      "issueNumber": null,
+      "issueReference": "MOCK ONLY - synthetic issue reference",
+      "issueUrl": null,
+      "verdict": "NOT_REPRODUCED",
+      "summary": "MOCK ONLY - The hypothetical candidate test did not fail with a qualifying signature.",
+      "createdAt": "2026-12-22T00:07:00.000Z",
+      "updatedAt": "2026-12-22T00:09:00.000Z",
+      "runs": [
+        {
+          "status": "pass",
+          "exitCode": 0,
+          "output": "MOCK ONLY - Synthetic test completed without the reported failure",
+          "startedAt": "2026-12-22T00:07:10.000Z",
+          "completedAt": "2026-12-22T00:07:20.000Z"
+        },
+        {
+          "status": "pass",
+          "exitCode": 0,
+          "output": "MOCK ONLY - Synthetic test completed without the reported failure",
+          "startedAt": "2026-12-22T00:07:30.000Z",
+          "completedAt": "2026-12-22T00:07:40.000Z"
+        },
+        {
+          "status": "pass",
+          "exitCode": 0,
+          "output": "MOCK ONLY - Synthetic test completed without the reported failure",
+          "startedAt": "2026-12-22T00:07:50.000Z",
+          "completedAt": "2026-12-22T00:08:00.000Z"
+        }
+      ],
+      "errorType": "MOCK ONLY - ReportedError",
+      "errorMessage": "MOCK ONLY - hypothetical expected error not observed",
+      "stackInsideProjectCode": false,
+      "testPath": "MOCK ONLY - test/synthetic-intermittent.test.ts",
+      "testHash": "MOCK ONLY - NOT A REAL HASH",
+      "testHashVerified": true,
+      "breakingCommit": null,
+      "suspectLocation": null,
+      "sonarGate": null,
+      "sonarLink": null,
+      "pullRequestUrl": null,
+      "pullRequestState": "NOT_CREATED",
+      "duplicateOf": null,
+      "blockedReason": null,
+      "workerSteps": [
+        { "stage": "MOCK ONLY - intake", "completedAt": "2026-12-22T00:07:05.000Z" },
+        { "stage": "MOCK ONLY - reproduce", "completedAt": "2026-12-22T00:08:05.000Z" }
+      ],
+      "checkpointStatus": "completed",
+      "mock": true
+    },
+    {
+      "id": "MOCK ONLY - ISSUE-004",
+      "title": "MOCK ONLY - Synthetic duplicate report",
+      "repositoryName": "MOCK ONLY - synthetic-library",
+      "repositoryUrl": null,
+      "issueNumber": null,
+      "issueReference": "MOCK ONLY - synthetic issue reference",
+      "issueUrl": null,
+      "verdict": "DUPLICATE",
+      "summary": "MOCK ONLY - This hypothetical report matches another synthetic report.",
+      "createdAt": "2026-12-22T00:09:00.000Z",
+      "updatedAt": "2026-12-22T00:09:30.000Z",
+      "runs": [
+        {
+          "status": "not_run",
+          "exitCode": null,
+          "output": "MOCK ONLY - Reproduction was skipped because a duplicate match was identified."
+        },
+        {
+          "status": "not_run",
+          "exitCode": null,
+          "output": "MOCK ONLY - Reproduction was skipped because a duplicate match was identified."
+        },
+        {
+          "status": "not_run",
+          "exitCode": null,
+          "output": "MOCK ONLY - Reproduction was skipped because a duplicate match was identified."
+        }
+      ],
+      "errorType": null,
+      "errorMessage": null,
+      "stackInsideProjectCode": null,
+      "testPath": null,
+      "testHash": null,
+      "testHashVerified": null,
+      "breakingCommit": null,
+      "suspectLocation": null,
+      "sonarGate": null,
+      "sonarLink": null,
+      "pullRequestUrl": null,
+      "pullRequestState": "NOT_CREATED",
+      "duplicateOf": "MOCK ONLY - ISSUE-001",
+      "blockedReason": null,
+      "workerSteps": [
+        { "stage": "MOCK ONLY - intake", "completedAt": "2026-12-22T00:09:10.000Z" }
+      ],
+      "checkpointStatus": "completed",
+      "mock": true
+    },
+    {
+      "id": "MOCK ONLY - ISSUE-005",
+      "title": "MOCK ONLY - Synthetic blocked report",
+      "repositoryName": "MOCK ONLY - synthetic-library",
+      "repositoryUrl": null,
+      "issueNumber": null,
+      "issueReference": "MOCK ONLY - synthetic issue reference",
+      "issueUrl": null,
+      "verdict": "BLOCKED",
+      "summary": "MOCK ONLY - The hypothetical investigation could not continue because its local runner was unavailable.",
+      "createdAt": "2026-12-22T00:10:00.000Z",
+      "updatedAt": "2026-12-22T00:12:00.000Z",
+      "runs": [
+        {
+          "status": "error",
+          "exitCode": null,
+          "output": "MOCK ONLY - Synthetic Docker runner unavailable",
+          "startedAt": "2026-12-22T00:10:10.000Z",
+          "completedAt": "2026-12-22T00:10:20.000Z"
+        },
+        {
+          "status": "not_run",
+          "exitCode": null,
+          "output": "MOCK ONLY - Not attempted after runner setup error"
+        },
+        {
+          "status": "not_run",
+          "exitCode": null,
+          "output": "MOCK ONLY - Not attempted after runner setup error"
+        }
+      ],
+      "errorType": null,
+      "errorMessage": null,
+      "stackInsideProjectCode": null,
+      "testPath": null,
+      "testHash": null,
+      "testHashVerified": null,
+      "breakingCommit": null,
+      "suspectLocation": null,
+      "sonarGate": "BLOCKED",
+      "sonarLink": null,
+      "pullRequestUrl": null,
+      "pullRequestState": "NOT_CREATED",
+      "duplicateOf": null,
+      "blockedReason": "MOCK ONLY - Synthetic Docker runner unavailable; no test result is claimed.",
+      "workerSteps": [
+        { "stage": "MOCK ONLY - intake", "completedAt": "2026-12-22T00:10:05.000Z" },
+        { "stage": "MOCK ONLY - setup", "completedAt": "2026-12-22T00:10:20.000Z" }
+      ],
+      "checkpointStatus": "interrupted",
+      "mock": true
+    }
+  ]
+}

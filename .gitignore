@@ -1,13 +1,27 @@
+﻿# Dependencies
 node_modules/
+
+# Build output
+dist/
+build/
+coverage/
+
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
-work/
-target/
-data/
-.scannerwork/
-.omega/
-coverage/
-evidence/*
-!evidence/.gitkeep
-# Shift logs in runs/ are committed on purpose: they are the unattended-run record.
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# TypeScript
+*.tsbuildinfo

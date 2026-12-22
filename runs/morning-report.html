@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ProofShift Morning Report</title>
+    <style>
+      body { margin: 0; background: #f4f7fb; color: #172033; font-family: system-ui, sans-serif; }
+      main { width: min(900px, calc(100% - 32px)); margin: 32px auto; }
+      .banner { background: #fff4cc; border: 1px solid #ffd666; border-radius: 10px; padding: 12px; color: #69460a; font-weight: 800; }
+      .summary { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin: 18px 0; }
+      .metric { border: 1px solid #d8dee9; background: white; border-radius: 8px; padding: 12px; }
+      .metric strong { display: block; font-size: 24px; }
+      article { margin-top: 24px; }
+      @media (max-width: 700px) { .summary { grid-template-columns: 1fr; } }
+      
+      :root {
+        color-scheme: light;
+        --ink: #172033;
+        --muted: #667085;
+        --line: #d8dee9;
+        --surface: #ffffff;
+        --canvas: #f4f7fb;
+        --proven: #137a4b;
+        --confirmation: #9a6700;
+        --not-reproduced: #475467;
+        --duplicate: #6941c6;
+        --blocked: #b42318;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--canvas);
+        color: var(--ink);
+        font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+      .card {
+        width: min(760px, calc(100% - 32px));
+        margin: 32px auto;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        background: var(--surface);
+        overflow: hidden;
+        box-shadow: 0 12px 32px rgba(23, 32, 51, 0.08);
+      }
+      .mock-banner {
+        padding: 10px 20px;
+        background: #fff4cc;
+        border-bottom: 1px solid #ffd666;
+        color: #69460a;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+      }
+      .header {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        align-items: flex-start;
+        padding: 22px;
+        border-bottom: 1px solid var(--line);
+      }
+      h1 { margin: 0 0 6px; font-size: 22px; }
+      .issue-meta { color: var(--muted); font-size: 14px; }
+      .verdict {
+        flex: none;
+        border-radius: 999px;
+        padding: 8px 12px;
+        border: 1px solid currentColor;
+        font-size: 13px;
+        font-weight: 800;
+        text-transform: uppercase;
+      }
+      .verdict-proven { color: var(--proven); background: #ecfdf3; }
+      .verdict-needs-confirmation { color: var(--confirmation); background: #fffaeb; }
+      .verdict-not-reproduced { color: var(--not-reproduced); background: #f2f4f7; }
+      .verdict-duplicate { color: var(--duplicate); background: #f4f3ff; }
+      .verdict-blocked { color: var(--blocked); background: #ffeded; }
+      .content { display: grid; gap: 16px; padding: 22px; }
+      .summary {
+        margin: 0;
+        line-height: 1.55;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+      .field {
+        min-width: 0;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 12px;
+      }
+      .label {
+        display: block;
+        margin-bottom: 5px;
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 700;
+        text-transform: uppercase;
+      }
+      .value {
+        overflow-wrap: anywhere;
+        font-size: 14px;
+        line-height: 1.45;
+      }
+      .runs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+      .run {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 10px;
+        text-align: center;
+        font-weight: 700;
+      }
+      a { color: #175cd3; }
+      @media (max-width: 620px) {
+        .header { flex-direction: column; }
+        .grid, .runs { grid-template-columns: 1fr; }
+      }
+    
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="banner">MOCK ONLY - This report uses synthetic local fixtures, not real evidence.</div>
+      <h1>ProofShift Morning Report</h1>
+      <p>Run: MOCK-RUN-ONLY | Generated: 2026-12-22T00:13:00.000Z</p>
+      <section class="summary">
+        <div class="metric"><strong>1</strong>Proven</div>
+        <div class="metric"><strong>1</strong>Needs confirmation</div>
+        <div class="metric"><strong>1</strong>Not reproduced</div>
+        <div class="metric"><strong>1</strong>Duplicate</div>
+        <div class="metric"><strong>1</strong>Blocked</div>
+      </section>
+      <article><main class="card">
+      <div class="mock-banner">MOCK ONLY - NOT REAL BUG EVIDENCE</div>
+      <header class="header">
+        <div>
+          <h1>MOCK ONLY - Synthetic proven issue (crash report)</h1>
+          <div class="issue-meta">MOCK ONLY - synthetic issue reference</div>
+        </div>
+        <div class="verdict verdict-proven">PROVEN</div>
+      </header>
+      <section class="content">
+        <p class="summary">MOCK ONLY - Illustrates a hypothetical crash report meeting the expected proof fields; no repository or test was actually checked.</p>
+        <div class="runs">
+          <div class="run">Run 1: FAIL</div>
+          <div class="run">Run 2: FAIL</div>
+          <div class="run">Run 3: FAIL</div>
+        </div>
+        <div class="grid">
+          <div class="field">
+            <span class="label">Error signature</span>
+            <span class="value">MOCK ONLY - TypeError: MOCK ONLY - synthetic error signature</span>
+          </div>
+          <div class="field">
+            <span class="label">Project-code stack match</span>
+            <span class="value">Yes</span>
+          </div>
+          <div class="field">
+            <span class="label">Regression test</span>
+            <span class="value">MOCK ONLY - test/synthetic-repro.test.ts</span>
+          </div>
+          <div class="field">
+            <span class="label">Test file hash</span>
+            <span class="value">MOCK ONLY - NOT A REAL HASH</span>
+          </div>
+          <div class="field">
+            <span class="label">Breaking commit</span>
+            <span class="value">MOCK ONLY - NOT A REAL COMMIT</span>
+          </div>
+          <div class="field">
+            <span class="label">Suspect location</span>
+            <span class="value">MOCK ONLY - src/synthetic.ts:12</span>
+          </div>
+          <div class="field">
+            <span class="label">Sonar gate</span>
+            <span class="value">PASSED</span>
+          </div>
+          <div class="field">
+            <span class="label">Pull request</span>
+            <span class="value">Unavailable</span>
+          </div>
+        </div>
+      </section>
+    </main></article>
+<article><main class="card">
+      <div class="mock-banner">MOCK ONLY - NOT REAL BUG EVIDENCE</div>
+      <header class="header">
+        <div>
+          <h1>MOCK ONLY - Synthetic unexpected output report</h1>
+          <div class="issue-meta">MOCK ONLY - synthetic issue reference</div>
+        </div>
+        <div class="verdict verdict-needs-confirmation">NEEDS CONFIRMATION</div>
+      </header>
+      <section class="content">
+        <p class="summary">MOCK ONLY - A hypothetical test fails consistently, but the expected output requires maintainer judgement.</p>
+        <div class="runs">
+          <div class="run">Run 1: FAIL</div>
+          <div class="run">Run 2: FAIL</div>
+          <div class="run">Run 3: FAIL</div>
+        </div>
+        <div class="grid">
+          <div class="field">
+            <span class="label">Error signature</span>
+            <span class="value">Unavailable</span>
+          </div>
+          <div class="field">
+            <span class="label">Project-code stack match</span>
+            <span class="value">Unavailable</span>
+          </div>
+          <div class="field">
+            <span class="label">Regression test</span>
+            <span class="value">MOCK ONLY - test/synthetic-output.test.ts</span>
+          </div>
+          <div class="field">
+            <span class="label">Test file hash</span>
+            <span class="value">MOCK ONLY - NOT A REAL HASH</span>
+          </div>
+          <div class="field">
+            <span class="label">Breaking commit</span>
+            <span class="value">Unavailable</span>
+          </div>
+          <div class="field">
+            <span class="label">Suspect location</span>
+            <span class="value">Unavailable</span>
+          </div>
+          <div class="field">
+            <span class="label">Sonar gate</span>
+            <span class="value">PENDING</span>
+          </div>
+          <div class="field">
+            <span class="label">Pull request</span>
+            <span class="value">Unavailable</span>
+          </div>
+        </div>
+      </section>
+    </main></article>
+<article><main class="card">
+      <div class="mock-banner">MOCK ONLY - NOT REAL BUG EVIDENCE</div>
+      <header class="header">
+        <div>
+          <h1>MOCK ONLY - Synthetic intermittent report</h1>
+          <div class="issue-meta">MOCK ONLY - synthetic issue reference</div>
+        </div>
+        <div class="verdict verdict-not-reproduced">NOT REPRODUCED</div>
+      </header>
+      <section class="content">
+        <p class="summary">MOCK ONLY - The hypothetical candidate test did not fail with a qualifying signature.</p>
+        <div class="runs">
+          <div class="run">Run 1: PASS</div>
+          <div class="run">Run 2: PASS</div>
+          <div class="run">Run 3: PASS</div>
+        </div>
+        <div class="grid">
+          <div class="field">
+            <span class="label">Error signature</span>
+            <span class="value">MOCK ONLY - ReportedError: MOCK ONLY - hypothetical expected error not observed</span>
+          </div>
+          <div class="field">
+            <span class="label">Project-code stack match</span>
+            <span class="value">No</span>
+          </div>
+          <div class="field">
+            <span class="label">Regression test</span>
+            <span class="value">MOCK ONLY - test/synthetic-intermittent.test.ts</span>
+          </div>
+          <div class="field">
+            <span class="label">Test file hash</span>
+            <span class="value">MOCK ONLY - NOT A REAL HASH</span>
+          </div>
+          <div class="field">
+            <span class="label">Breaking commit</span>
+            <span class="value">Unavailable</span>
+          </div>
+          <div class="field">
+            <span class="label">Suspect location</span>
+            <span class="value">Unavailable</span>
+          </div>
+          <div class="field">
+            <span class="label">Sonar gate</span>
+            <span class="value">Unavailable</span>
+          </div>
+          <div class="field">
+            <span class="label">Pull request</span>
+            <span class="value">Unavailable</span>
+          </div>
+        </div>
+      </section>
+    </main></article>
+<article><main class="card">
+      <div class="mock-banner">MOCK ONLY - NOT REAL BUG EVIDENCE</div>
+      <header class="header">
+        <div>
+          <h1>MOCK ONLY - Synthetic duplicate report</h1>
+          <div class="issue-meta">MOCK ONLY - synthetic issue reference</div>
+        </div>
+        <div class="verdict verdict-duplicate">DUPLICATE</div>
+      </header>
+      <section class="content">
+        <p class="summary">MOCK ONLY - This hypothetical report matches another synthetic report.</p>
+        <div class="runs">
+          <div class="run">Run 1: NOT RUN</div>
+          <div class="run">Run 2: NOT RUN</div>
+          <div class="run">Run 3: NOT RUN</div>
+        </div>
+        <div class="grid">
+          <div class="field">
+            <span class="label">Error signature</span>
+            <span class="value">Unavailable</span>
+          </div>
+          <div class="field">
+            <span class="label">Project-code stack match</span>
+            <span class="value">Unavailable</span>
+          </div>
+          <div class="field">
+            <span class="label">Regression test</span>
+            <span class="value">Unavailable</span>
+          </div>
+          <div class="field">
+            <span class="label">Test file hash</span>
+            <span class="value">Unavailable</span>
+          </div>
+          <div class="field">
+            <span class="label">Breaking commit</span>
+            <span class="value">Unavailable</span>
+          </div>
+          <div class="field">
+            <span class="label">Suspect location</span>
+            <span class="value">Unavailable</span>
+          </div>
+          <div class="field">
+            <span class="label">Sonar gate</span>
+            <span class="value">Unavailable</span>
+          </div>
+          <div class="field">
+            <span class="label">Pull request</span>
+            <span class="value">Unavailable</span>
+          </div>
+        </div>
+      </section>
+    </main></article>
+<article><main class="card">
+      <div class="mock-banner">MOCK ONLY - NOT REAL BUG EVIDENCE</div>
+      <header class="header">
+        <div>
+          <h1>MOCK ONLY - Synthetic blocked report</h1>
+          <div class="issue-meta">MOCK ONLY - synthetic issue reference</div>
+        </div>
+        <div class="verdict verdict-blocked">BLOCKED</div>
+      </header>
+      <section class="content">
+        <p class="summary">MOCK ONLY - The hypothetical investigation could not continue because its local runner was unavailable.</p>
+        <div class="runs">
+          <div class="run">Run 1: ERROR</div>
+          <div class="run">Run 2: NOT RUN</div>
+          <div class="run">Run 3: NOT RUN</div>
+        </div>
+        <div class="grid">
+          <div class="field">
+            <span class="label">Error signature</span>
+            <span class="value">Unavailable</span>
+          </div>
+          <div class="field">
+            <span class="label">Project-code stack match</span>
+            <span class="value">Unavailable</span>
+          </div>
+          <div class="field">
+            <span class="label">Regression test</span>
+            <span class="value">Unavailable</span>
+          </div>
+          <div class="field">
+            <span class="label">Test file hash</span>
+            <span class="value">Unavailable</span>
+          </div>
+          <div class="field">
+            <span class="label">Breaking commit</span>
+            <span class="value">Unavailable</span>
+          </div>
+          <div class="field">
+            <span class="label">Suspect location</span>
+            <span class="value">Unavailable</span>
+          </div>
+          <div class="field">
+            <span class="label">Sonar gate</span>
+            <span class="value">BLOCKED</span>
+          </div>
+          <div class="field">
+            <span class="label">Pull request</span>
+            <span class="value">Unavailable</span>
+          </div>
+        </div>
+      </section>
+    </main></article>
+    </main>
+  </body>
+</html>

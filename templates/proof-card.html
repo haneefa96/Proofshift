@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ProofShift Proof Card</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #172033;
+        --muted: #667085;
+        --line: #d8dee9;
+        --surface: #ffffff;
+        --canvas: #f4f7fb;
+        --proven: #137a4b;
+        --confirmation: #9a6700;
+        --not-reproduced: #475467;
+        --duplicate: #6941c6;
+        --blocked: #b42318;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--canvas);
+        color: var(--ink);
+        font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+      .card {
+        width: min(760px, calc(100% - 32px));
+        margin: 32px auto;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        background: var(--surface);
+        overflow: hidden;
+        box-shadow: 0 12px 32px rgba(23, 32, 51, 0.08);
+      }
+      .mock-banner {
+        padding: 10px 20px;
+        background: #fff4cc;
+        border-bottom: 1px solid #ffd666;
+        color: #69460a;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+      }
+      .header {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        align-items: flex-start;
+        padding: 22px;
+        border-bottom: 1px solid var(--line);
+      }
+      h1 { margin: 0 0 6px; font-size: 22px; }
+      .issue-meta { color: var(--muted); font-size: 14px; }
+      .verdict {
+        flex: none;
+        border-radius: 999px;
+        padding: 8px 12px;
+        border: 1px solid currentColor;
+        font-size: 13px;
+        font-weight: 800;
+        text-transform: uppercase;
+      }
+      .verdict-proven { color: var(--proven); background: #ecfdf3; }
+      .verdict-needs-confirmation { color: var(--confirmation); background: #fffaeb; }
+      .verdict-not-reproduced { color: var(--not-reproduced); background: #f2f4f7; }
+      .verdict-duplicate { color: var(--duplicate); background: #f4f3ff; }
+      .verdict-blocked { color: var(--blocked); background: #ffeded; }
+      .content { display: grid; gap: 16px; padding: 22px; }
+      .summary {
+        margin: 0;
+        line-height: 1.55;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+      .field {
+        min-width: 0;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 12px;
+      }
+      .label {
+        display: block;
+        margin-bottom: 5px;
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 700;
+        text-transform: uppercase;
+      }
+      .value {
+        overflow-wrap: anywhere;
+        font-size: 14px;
+        line-height: 1.45;
+      }
+      .runs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+      .run {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 10px;
+        text-align: center;
+        font-weight: 700;
+      }
+      a { color: #175cd3; }
+      @media (max-width: 620px) {
+        .header { flex-direction: column; }
+        .grid, .runs { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="mock-banner">MOCK ONLY - NOT REAL BUG EVIDENCE</div>
+      <header class="header">
+        <div>
+          <h1>{{TITLE}}</h1>
+          <div class="issue-meta">{{ISSUE_REFERENCE}}</div>
+        </div>
+        <div class="verdict {{VERDICT_CLASS}}">{{VERDICT}}</div>
+      </header>
+      <section class="content">
+        <p class="summary">{{SUMMARY}}</p>
+        <div class="runs">
+          <div class="run">Run 1: {{RUN_1}}</div>
+          <div class="run">Run 2: {{RUN_2}}</div>
+          <div class="run">Run 3: {{RUN_3}}</div>
+        </div>
+        <div class="grid">
+          <div class="field">
+            <span class="label">Error signature</span>
+            <span class="value">{{ERROR_SIGNATURE}}</span>
+          </div>
+          <div class="field">
+            <span class="label">Project-code stack match</span>
+            <span class="value">{{STACK_MATCH}}</span>
+          </div>
+          <div class="field">
+            <span class="label">Regression test</span>
+            <span class="value">{{TEST_PATH}}</span>
+          </div>
+          <div class="field">
+            <span class="label">Test file hash</span>
+            <span class="value">{{TEST_HASH}}</span>
+          </div>
+          <div class="field">
+            <span class="label">Breaking commit</span>
+            <span class="value">{{BREAKING_COMMIT}}</span>
+          </div>
+          <div class="field">
+            <span class="label">Suspect location</span>
+            <span class="value">{{SUSPECT_LOCATION}}</span>
+          </div>
+          <div class="field">
+            <span class="label">Sonar gate</span>
+            <span class="value">{{SONAR_GATE}}</span>
+          </div>
+          <div class="field">
+            <span class="label">Pull request</span>
+            <span class="value">{{PULL_REQUEST}}</span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

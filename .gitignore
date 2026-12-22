@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+!.env.example
+work/
+target/
+data/
+.scannerwork/
+.omega/
+coverage/
+evidence/*
+!evidence/.gitkeep
+# Shift logs in runs/ are committed on purpose: they are the unattended-run record.
